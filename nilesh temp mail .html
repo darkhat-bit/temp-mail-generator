@@ -3,8 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Temp Mail Generator</title>
+    <title>Temp Mail Generator — Free Disposable Email &amp; Instant OTP Inbox</title>
+    <meta name="description" content="Generate a free temporary disposable email address in seconds. Catch verification codes and OTPs with one-click copy, sandboxed email reading, and zero sign-up." />
+    <meta name="keywords" content="temp mail, temporary email, disposable email, fake email generator, temp mail for otp, burner email, free temp mail" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://temp-mail-generator-kappa.vercel.app/" />
     <link rel="icon" type="image/svg+xml" href="logo.svg" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://temp-mail-generator-kappa.vercel.app/" />
+    <meta property="og:title" content="Temp Mail Generator — Free Disposable Email &amp; Instant OTP Inbox" />
+    <meta property="og:description" content="Keep your real email out of spam lists. Grab a disposable address, extract OTPs in one click, and read emails safely." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Temp Mail Generator — Free Disposable Email &amp; Instant OTP Inbox" />
+    <meta name="twitter:description" content="Instant temporary email with one-click OTP copy and sandboxed reader. No sign-up required." />
+
+    <!-- Structured Data (WebApplication + FAQPage) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Temp Mail Generator",
+          "url": "https://temp-mail-generator-kappa.vercel.app/",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "All",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "description": "Free disposable temporary email generator with instant OTP extraction and sandboxed HTML email viewer."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is Temp Mail Generator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Temp Mail Generator gives you an instant disposable email address with zero sign-up so you can receive verification codes and sign-up emails without exposing your personal inbox to spam."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does one-click OTP extraction work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When a verification email arrives, Temp Mail Generator automatically detects the OTP code and displays a one-click Copy button right inside the inbox and email reader."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is my temporary inbox private and safe?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Incoming HTML emails are rendered inside a sandboxed iframe, and you can switch addresses or delete your temporary inbox anytime."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -340,6 +404,45 @@
             </div>
         </section>
     </main>
+
+    <!-- Minimal Editorial FAQ Section (SEO & User Guide) -->
+    <section aria-label="Frequently Asked Questions" class="w-full border-t hairline">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-4 space-y-2">
+                <h2 class="font-display text-3xl leading-tight">Quick answers</h2>
+                <p class="text-xs sm:text-sm text-stone-500 dark:text-stone-400">Everything you need to know about using a disposable inbox safely.</p>
+            </div>
+            <div class="lg:col-span-8 divide-y hairline border-t border-b hairline">
+                <details class="py-3.5 group" open>
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none text-sm font-semibold">
+                        <span>What is Temp Mail Generator?</span>
+                        <span class="material-symbols-outlined text-base text-stone-400 group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="mt-2 text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
+                        Temp Mail Generator creates an instant, disposable email address with zero sign-up. Use it for website registrations, trials, and downloads so your primary inbox stays free from spam.
+                    </p>
+                </details>
+                <details class="py-3.5 group">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none text-sm font-semibold">
+                        <span>How does one-click OTP extraction work?</span>
+                        <span class="material-symbols-outlined text-base text-stone-400 group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="mt-2 text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
+                        Whenever a verification email arrives, Temp Mail Generator scans the message for verification codes and highlights a one-click Copy button directly in your inbox and reader.
+                    </p>
+                </details>
+                <details class="py-3.5 group">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none text-sm font-semibold">
+                        <span>How long does my temporary email stay active?</span>
+                        <span class="material-symbols-outlined text-base text-stone-400 group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="mt-2 text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
+                        Each session starts with a 10-minute timer that you can reset anytime using the Extend button, or wipe immediately with New address or Delete.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
 
     <!-- Grounded Full-Width Footer -->
     <footer class="w-full border-t hairline mt-auto">

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://temp-mail-generator-kappa.vercel.app/sitemap.xml
