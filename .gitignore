@@ -1,5 +1,6 @@
 # Large media & local artifacts (keep repo lightweight for Vercel)
 temp-mail-promo-youtube.mp4
+temp-mail-thumbnail.png
 *.mp4
 *.mov
 *.wav
