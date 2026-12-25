@@ -889,7 +889,13 @@
                     const url = `${GUERRILLA_API_BASE}?f=get_email_list&offset=0&sid_token=${encodeURIComponent(account.token)}`;
                     const data = await httpRequest(url);
                     const list = Array.isArray(data?.list) ? data.list : [];
-                    return list.map((m) => normalizeGuerrillaMessage(m, account.address));
+                    return list
+                        .filter((m) => {
+                            const from = String(m?.mail_from || '').toLowerCase();
+                            const subj = String(m?.mail_subject || '').toLowerCase();
+                            return !(from.includes('guerrillamail.com') && subj.includes('welcome to guerrilla mail'));
+                        })
+                        .map((m) => normalizeGuerrillaMessage(m, account.address));
                 },
                 async getMessage(account, id) {
                     const url = `${GUERRILLA_API_BASE}?f=fetch_email&email_id=${encodeURIComponent(id)}&sid_token=${encodeURIComponent(account.token)}`;
@@ -1098,7 +1104,7 @@
 
             DOMElements.homeScreen.classList.add('hidden', 'lg:flex');
             if (DOMElements.readerPlaceholder) {
-                DOMElements.readerPlaceholder.classList.add('hidden');
+                DOMElements.readerPlaceholder.classList.add('hidden', 'lg:hidden');
             }
             DOMElements.emailScreen.classList.remove('hidden');
             DOMElements.emailScreen.classList.add('flex');
@@ -1245,7 +1251,7 @@
             DOMElements.emailScreen.classList.add('hidden');
             DOMElements.emailScreen.classList.remove('flex');
             if (DOMElements.readerPlaceholder) {
-                DOMElements.readerPlaceholder.classList.remove('hidden');
+                DOMElements.readerPlaceholder.classList.remove('hidden', 'lg:hidden');
             }
             Array.from(DOMElements.inboxList.children).forEach((el) => {
                 el.classList.remove('bg-[#F3EFE8]', 'dark:bg-[#24201C]');
