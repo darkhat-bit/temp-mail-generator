@@ -1,0 +1,22 @@
+# Large media & local artifacts (keep repo lightweight for Vercel)
+temp-mail-promo-youtube.mp4
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
